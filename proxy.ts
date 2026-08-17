@@ -12,7 +12,7 @@ const protectedMatchers = [
 
 const authPages = ["/login", "/register"];
 
-export async function middleware(req: NextRequest) {
+export async function proxy(req: NextRequest) {
   const { pathname, search } = req.nextUrl;
   const token = await getToken({
     req,
